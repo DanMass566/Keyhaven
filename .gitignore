@@ -1,0 +1,16 @@
+# Python virtual environment 
+.venv/
+
+# Python cache files 
+__pycache__/
+*.pyc
+
+# Pytest cache 
+.pytest_cache/
+
+# Sensitive vault data 
+vault.json
+*.vault
+
+# Environment Variables and Secrets
+.env
